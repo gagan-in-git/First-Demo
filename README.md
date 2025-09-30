@@ -1,4 +1,4 @@
 # First-Demo
 My first repository.
 <br>
-Author - Gagan
+Author - Gagan Gowda
